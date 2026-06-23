@@ -1,0 +1,42 @@
+# Environment Files
+.env
+.env.*
+*.env
+
+# Local Config
+local.properties
+
+# Secrets
+secrets.properties
+apikeys.properties
+keys.properties
+google-services.json
+
+# Firebase Service Accounts
+serviceAccountKey.json
+firebase-adminsdk*.json
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+/out/
+
+# Build Outputs
+build/
+app/build/
+
+# Gradle Cache
+.gradle/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Project Specific
+/captures
+.externalNativeBuild
+.cxx
